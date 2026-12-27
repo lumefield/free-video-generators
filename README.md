@@ -36,6 +36,7 @@ Open `index.html` in any browser. No build step, no server, no paid APIs, no sig
 | [Runway](https://runwayml.com) | Gen-4 Turbo | 125 credits, ONE TIME only — never refills. About 25 seconds of Gen-4 Turbo total. Gen-4.5 is NOT on the free plan. | 10s | 720p | Yes | No |
 | [Hailuo (MiniMax)](https://hailuoai.com) | Hailuo / MiniMax H3 | One-time signup credits only — the recurring daily bonus was removed in 2026. | 6s | 720p | Yes | No |
 | [Luma Dream Machine](https://lumalabs.ai) | Ray3 / Ray2 | No recurring free plan on its pricing page (checked 10 Nov 2026). Only trial credits — amount not published. | 10s | Up to 1080p | Yes | No |
+| [LobbyClip](https://www.lobbyclip.com/) | Not publicly specified here | Eligible Google accounts: ONE lifetime 3-second 480p trial during daily trial hours, subject to capacity; never refills. Official pricing checked 27 Dec 2026. | 3s (trial) | 480p (trial) | Not verified | Not verified |
 
 ### 🔵 Free forever — open-source, run it yourself
 
